@@ -1,0 +1,49 @@
+[{
+        "Month": "1",
+        "Financial Aid": 41,
+        "Housing": 82,
+        "ITS": 57,
+        "Library": 53,
+        "office of student life": 11
+    },
+    {
+        "Month": "2",
+        "Financial Aid": 24,
+        "Housing": 56,
+        "ITS": 43,
+        "Library": 33,
+        "office of student life": 12
+    },
+    {
+        "Month": "3",
+        "Financial Aid": 40,
+        "Housing": 80,
+        "ITS": 61,
+        "Library": 55,
+        "office of student life": 17
+    },
+    {
+        "Month": "4",
+        "Financial Aid": 65,
+        "Housing": 144,
+        "ITS": 89,
+        "Library": 108,
+        "office of student life": 32
+    },
+    {
+        "Month": "5",
+        "Financial Aid": 29,
+        "Housing": 68,
+        "ITS": 50,
+        "Library": 53,
+        "office of student life": 16
+    },
+    {
+        "Month": "6",
+        "Financial Aid": 114,
+        "Housing": 240,
+        "ITS": 125,
+        "Library": 128,
+        "office of student life": 49
+    }
+]

@@ -1,0 +1,61 @@
+[{
+    "QUESTION": "room rates at buildingname",
+    "Counts": 2
+}, {
+    "QUESTION": "get the cost of rooms at buildingname",
+    "Counts": 2
+}, {
+    "QUESTION": "hire room at buildingname",
+    "Counts": 2
+}, {
+    "QUESTION": "find the rent at buildingname",
+    "Counts": 2
+}, {
+    "QUESTION": "find the cost of rooms at buildingname",
+    "Counts": 2
+}, {
+    "QUESTION": "pull up the cost of rooms at buildingname",
+    "Counts": 2
+}, {
+    "QUESTION": "tell the cost of rooms at buildingname",
+    "Counts": 2
+}, {
+    "QUESTION": "buildingname room rates",
+    "Counts": 2
+}, {
+    "QUESTION": "buildingname rent",
+    "Counts": 2
+}, {
+    "QUESTION": "can I get 3D printing done on campus",
+    "Counts": 1
+}, {
+    "QUESTION": "can I get a book from an outside library",
+    "Counts": 1
+}, {
+    "QUESTION": "can I get a spare cell phone charger",
+    "Counts": 1
+}, {
+    "QUESTION": "can I get company loan",
+    "Counts": 1
+}, {
+    "QUESTION": "your thoughts on my resume",
+    "Counts": 1
+}, {
+    "QUESTION": "can I distribute flyers at all places",
+    "Counts": 1
+}, {
+    "QUESTION": "can I get doctor consultation",
+    "Counts": 1
+}, {
+    "QUESTION": "can I get equipments on loan",
+    "Counts": 1
+}, {
+    "QUESTION": "can I get fund for posters",
+    "Counts": 1
+}, {
+    "QUESTION": "can I get funds for my organization",
+    "Counts": 1
+}, {
+    "QUESTION": "can I find helpdesk downtown",
+    "Counts": 1
+}]
